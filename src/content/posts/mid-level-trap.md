@@ -4,7 +4,7 @@ description: "The engineers most at risk from AI aren't juniors. They're mid-lev
 pubDatetime: 2026-12-01
 tags: [ai, career, ios, swift]
 ogImage: /images/mid-level-trap-cover.png
-draft: true
+draft: false
 ---
 
 The engineers most at risk from AI aren't juniors.
