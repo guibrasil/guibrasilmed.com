@@ -1,7 +1,7 @@
 ---
 title: "Apple Foundation Models: three lines of Swift, no API key, no cloud bill"
 description: "iOS 26 ships a 3B-parameter model to every developer for free. Here's what it can actually do, what it can't, and how to integrate it in a real app without surprises."
-pubDatetime: 2026-11-30
+pubDatetime: 2026-12-02
 tags: [swift, ios, ai, foundation-models]
 ogImage: /images/foundation-models-cover.png
 draft: false
