@@ -4,7 +4,7 @@ description: "iOS 26 ships a 3B-parameter model to every developer for free. Her
 pubDatetime: 2026-11-30
 tags: [swift, ios, ai, foundation-models]
 ogImage: /images/foundation-models-cover.png
-draft: true
+draft: false
 ---
 
 No API key. No network request. No cost per token. No privacy review for sending user data to a third party.
