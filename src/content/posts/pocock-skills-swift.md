@@ -1,10 +1,10 @@
 ---
 title: "The Matt Pocock workflow, translated for Swift"
 description: "Pocock built the best AI coding methodology in the TypeScript world. The core idea — interview before code — works for iOS development too. Here's how to adapt it."
-pubDatetime: 2026-12-03
+pubDatetime: 2026-12-05
 tags: [swift, ios, ai, workflow]
 ogImage: /images/pocock-skills-cover.png
-draft: true
+draft: false
 ---
 
 Matt Pocock is a TypeScript educator. His AI Hero platform teaches AI-assisted coding to engineers, and his /skills library for Claude Code has become one of the most referenced methodologies in the AI-coding space. The workflow he's built has nothing specifically to do with TypeScript. It has everything to do with how to work with a coding agent without producing garbage.
