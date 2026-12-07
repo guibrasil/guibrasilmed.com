@@ -1,10 +1,10 @@
 ---
 title: "App Intents are the AI layer nobody is talking about"
 description: "App Intents started as a Shortcuts feature. In iOS 26, they became the bridge between your app and Apple's agentic AI. Most tutorials haven't caught up. Here's what actually changed."
-pubDatetime: 2026-12-04
+pubDatetime: 2026-12-07
 tags: [swift, ios, ai, app-intents, swiftui]
 ogImage: /images/app-intents-ai-cover.png
-draft: true
+draft: false
 ---
 
 Most App Intents tutorials start the same way: "App Intents let you expose your app's functionality to Siri and Shortcuts."
