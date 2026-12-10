@@ -1,10 +1,10 @@
 ---
 title: "What 27% of your code being AI-written actually means for code review"
 description: "AI-authored code reached 27% of production in 2026. The review skill is now the core engineering skill. Here's how AI output fails differently than human output, and how to catch it."
-pubDatetime: 2026-12-05
+pubDatetime: 2026-12-10
 tags: [swift, ios, ai, testing]
 ogImage: /images/ai-code-review-cover.png
-draft: true
+draft: false
 ---
 
 27% of production code is AI-authored in 2026. Gartner projects 60% by the end of the year.
