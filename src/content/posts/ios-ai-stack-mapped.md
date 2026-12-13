@@ -1,10 +1,10 @@
 ---
 title: "The iOS AI stack, mapped"
 description: "Foundation Models, Core ML, App Intents, MCP, and external LLMs. Five technologies, one app, no clear map. Here's how they fit together and when to use each."
-pubDatetime: 2026-12-06
+pubDatetime: 2026-12-13
 tags: [swift, ios, ai, architecture, foundation-models]
 ogImage: /images/ios-ai-stack-cover.png
-draft: true
+draft: false
 ---
 
 There are five distinct AI layers an iOS developer needs to understand in 2026. Most tutorials cover one of them in isolation. Few explain how they relate to each other, when to use each, or what happens when you need more than one in the same app.
